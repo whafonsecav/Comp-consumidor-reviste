@@ -49,7 +49,7 @@
           setCurrent(slides.indexOf(e.target));
         }
       });
-    }, { root: deck, threshold: [0.5] });
+    }, { root: null, threshold: [0.5] });
     slides.forEach(function (s) { io.observe(s); });
   }
 
@@ -97,15 +97,22 @@
     window.print();
   });
 
-  /* ─── Gesto táctil vertical ─── */
-  var y0 = null;
-  deck.addEventListener('touchstart', function (e) { y0 = e.touches[0].clientY; }, { passive: true });
-  deck.addEventListener('touchend', function (e) {
-    if (y0 === null) return;
-    var dy = y0 - e.changedTouches[0].clientY;
-    if (Math.abs(dy) > 70) go(current + (dy > 0 ? 1 : -1));
-    y0 = null;
-  }, { passive: true });
+  /* ─── Gesto táctil ───
+     En pantallas pequeñas las láminas densas son más altas que el visor y el
+     usuario necesita desplazarse DENTRO de ellas. Un gesto propio que salta de
+     lámina competiría con ese scroll, así que aquí manda el nativo + snap.
+     El atajo por gesto queda solo para punteros grandes sin teclado. */
+  var esTactilPequeno = window.matchMedia('(max-width:900px),(max-height:560px)').matches;
+  if (!esTactilPequeno) {
+    var y0 = null;
+    deck.addEventListener('touchstart', function (e) { y0 = e.touches[0].clientY; }, { passive: true });
+    deck.addEventListener('touchend', function (e) {
+      if (y0 === null) return;
+      var dy = y0 - e.changedTouches[0].clientY;
+      if (Math.abs(dy) > 70) go(current + (dy > 0 ? 1 : -1));
+      y0 = null;
+    }, { passive: true });
+  }
 
   deck.focus({ preventScroll: true });
 })();

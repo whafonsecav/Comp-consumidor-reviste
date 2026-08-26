@@ -17,19 +17,30 @@ Todas las cifras de las láminas 2 y 3 se investigaron en fuentes públicas de *
 | **27 prendas** al año por colombiano (12 en 2013) | 27 prendas/persona/año | Raddar CKG e Inexmoda | 2025 |
 | **3,5 horas** de salario mínimo por prenda (11,7 en 2013) | de 11,7 h a 3,5 h | Raddar CKG e Inexmoda | 2025 |
 | **$36,7 billones** COP gastados en moda por los hogares | +10,25 % en valor, +6,46 % en volumen | Raddar CKG | 2025 |
-| **7.500 litros** de agua por jean | hasta 7.500 L de agua en todo el ciclo | Huella hídrica textil (literatura del sector) | 2025 |
-| **12 meses** de racionamiento de agua en Bogotá | abr. 2024 – 12 abr. 2025; 2024 fue el año más seco en 50 años | Acueducto de Bogotá / Alcaldía de Bogotá | abr. 2025 |
 | **8 %** de emisiones globales de GEI; uso de una prenda **−36 %**; **<1 %** se recicla en ropa nueva; **92 millones t** de residuo textil global | — | PNUMA (UNEP), Día Internacional del Cero Residuo | 2025 |
 
-> ⚠️ La cifra de **7.500 litros por jean** es un rango de literatura sectorial, no una medición oficial colombiana. Presentarla como orden de magnitud.
-> ⚠️ El dato de **147.767 t/año** (ene. 2025) y el de **400 t/día** (jun. 2026) provienen de mediciones distintas; 400 t/día equivale a ~146.000 t/año, por lo que son consistentes entre sí.
+### ⚠️ Discrepancia oficial: el Distrito publica DOS magnitudes
+
+Este es el punto que hay que tener listo si el jurado pregunta.
+
+| Magnitud | Equivale a | Fuente | Fecha |
+|---|---|---|---|
+| **147.767 t/año** ≈ **400 t/día** | 5,9 % de las 6.769 t/día que recibe el relleno | Alcaldía de Bogotá; reiterada por Sec. de Ambiente vía El Tiempo | ene. 2025 y jun. 2026 |
+| **216.000 t/año** ≈ **592 t/día** | **8,75 %** de lo que se entierra en Doña Juana | «Mediciones del Distrito» vía El Espectador | may. 2026 |
+
+**La lámina usa la cifra conservadora (400 t/día)** y declara la discrepancia en el propio cuerpo de la lámina. Nunca citar el 8,75 % y las 400 t/día como si fueran el mismo hecho: implican volúmenes distintos.
+
+Si preguntan: *«el Distrito ha reportado ambas; usamos la menor para no inflar el problema»*. Reconocer el rango fortalece el argumento, no lo debilita.
+
+> ⚠️ **Tarjeta retirada.** La versión anterior incluía «7.500 litros de agua por jean». Se eliminó: es un rango de literatura sectorial, **sin autoridad ni año verificables**, y no resiste una pregunta sobre su origen. Quedó reemplazada por la cifra del PNUMA (2025) sobre emisiones, que sí tiene emisor y fecha. La huella hídrica se puede mencionar de viva voz como contexto, nunca como dato de lámina.
+> ⚠️ La cifra del **PNUMA está marcada en la lámina como global, no local**. No es un dato de Bogotá y no debe presentarse como tal.
 
 **Enlaces**
 - https://www.eltiempo.com/bogota/bogota-amplia-la-estrategia-renovamoda-con-31-puntos-para-reciclar-ropa-y-calzado-estos-son-los-lugares-en-los-que-podra-llevar-las-prendas-3568032
 - https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/moda-circular-en-bogota-2025-usos-para-la-ropa-de-segunda-mano
 - https://www.unep.org/news-and-stories/press-release/unsustainable-fashion-and-textiles-focus-international-day-zero
 - https://ar.fashionnetwork.com/news/El-consumo-de-moda-en-colombia-da-preferencia-al-volumen-sobre-la-calidad,1828737.html
-- https://es.wikipedia.org/wiki/Crisis_h%C3%ADdrica_de_la_sabana_de_Bogot%C3%A1_(2024-2025)
+- https://www.elespectador.com/bogota/jeans-reciclados-se-vuelven-bolsos-bogota-estrena-este-sabado-su-primera-coleccion-circular/
 
 ---
 
@@ -46,7 +57,9 @@ Todas las cifras de las láminas 2 y 3 se investigaron en fuentes públicas de *
 | **5 %** con intento de suicidio en 30 días | 5 % (6,7 % mujeres, 4,6 % hombres) | VIII Censo 2024 / SDIS | 2025 |
 | **10,6 %** de población extranjera | frente a 0,7 % en 2017 | VIII Censo 2024 / SDIS | 2025 |
 
-> ⚠️ El VIII Censo se **levantó** entre el 30 de septiembre y el 14 de octubre de 2024 y se **publicó** en febrero de 2025. Es el conteo oficial más reciente: citarlo como «Censo 2024, publicado en 2025».
+> ⚠️ El VIII Censo se **levantó** entre el 30 de septiembre y el 14 de octubre de 2024 y se **publicó** el 14 de febrero de 2025. Es el conteo oficial más reciente: citarlo como «Censo 2024, publicado en 2025».
+>
+> ⚠️ **Por qué se compara con 2017 y no con 2025.** Bogotá **no censa esta población todos los años**: el VII Censo es de 2017 y el VIII de 2024. Son las dos mediciones consecutivas de la misma entidad con la misma metodología, así que 2017 es el único término de comparación válido. No existe un censo de 2025 ni de 2026 con el cual comparar. Esto queda explicado en la propia lámina, no solo en el guion, porque es la primera pregunta que hará un jurado.
 > ⚠️ El argumento de la donación denigrante se apoya en Synergia y Universidad Nacional (2011) para el marco conceptual, pero la **evidencia cuantitativa de la lámina es de 2025** (el 52,9 % de rechazo del censo). Se prefiere el dato reciente.
 
 **Enlaces**
